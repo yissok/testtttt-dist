@@ -1,0 +1,33 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1",
+  "app": "testtttt",
+  "global": "__sveltekit_1u47ohl",
+  "start": "_app/immutable/entry/start.CsoFO7HP.js",
+  "appEntry": "_app/immutable/entry/app.Dd9962X_.js",
+  "styles": [
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/assets/0.DhiSY61-.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/entry/start.CsoFO7HP.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/chunks/CC_rpuC9.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/chunks/CKkVDhfK.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/entry/app.Dd9962X_.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/chunks/BML5VPQa.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/chunks/Cb-DhW6w.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/chunks/CB6x2PCP.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/chunks/Cjf9b3LR.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/chunks/1lKozedN.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/nodes/0.Dsm75PSZ.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/chunks/DTdCCy-O.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/chunks/BnJgFoqQ.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/chunks/CsBfIGmF.js",
+    "https://yissok.github.io/testtttt-dist/releases/420397e68f2676a8f7f69cb94c9ab0403f3ff5a3-46173414640-1/_app/immutable/chunks/CTTJvg8w.js"
+  ],
+  "social": {
+    "title": "Testtttt",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+}
